@@ -4,7 +4,7 @@ Rapid Aid is a Java-based console application developed as part of a university 
 
 The project focuses on managing emergency incidents by allowing users to register incidents, calculate priority levels, monitor available response resources, and update assigned units.
 
-Features
+Features:
 
 Register medical and fire emergencies.
 
