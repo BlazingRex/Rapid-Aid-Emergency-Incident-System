@@ -1,3 +1,5 @@
+<img width="1320" height="768" alt="Registering incident" src="https://github.com/user-attachments/assets/d866c5f6-c9a9-4a78-a018-30b3673ab2b7" />
+<img width="1320" height="768" alt="Registering incident" src="https://github.com/user-attachments/assets/a6cc443b-4ce3-441e-bf1f-d7af41a2237b" />
 Rapid Aid is a Java-based console application developed as part of a university module project.
 
 The project focuses on managing emergency incidents by allowing users to register incidents, calculate priority levels, monitor available response resources, and update assigned units.
